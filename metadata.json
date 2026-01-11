@@ -1,0 +1,7 @@
+{
+  "name": "JurisMind - Legal Assistant",
+  "description": "A legal AI assistant for Bangladesh providing explainable legal guidance, document analysis, and AI-powered image editing for legal professionals and citizens.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
